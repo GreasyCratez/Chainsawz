@@ -1,0 +1,29 @@
+{
+  "name": "Chainsawz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Chsw",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "CHAINSAWZ",
+  "knobs": [
+    { "parameter": 4, "label": "Dist" },
+    { "parameter": 2, "label": "Low" },
+    { "parameter": 3, "label": "High" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 11, "label": "Sub" },
+    { "parameter": 10, "label": "Gate" },
+    { "parameter": 8, "label": "Rip" }
+  ],
+  "file32": "VST/chainsawz-arm32.so",
+  "file64": "VST/chainsawz-arm64.so",
+  "description": "A buzz-saw distortion modelled stage by stage: two transistor stages, asymmetric op-amp clipping, germanium crossover, hard clipping and three huge tone bands. Dimed switch, clean Sub Blend for 808s and drums, fast gate and a circuit-bent BENT page. Stereo.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}

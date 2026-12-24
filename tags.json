@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "chainsawz",
+  "kind": "effect",
+  "style": "distortion",
+  "family": "Drive",
+  "tags": ["saturation", "heavy", "pedal-style", "circuit-bent"],
+  "clap": ["audio-effect", "distortion", "stereo"],
+  "vst3": "Fx|Distortion"
+}
